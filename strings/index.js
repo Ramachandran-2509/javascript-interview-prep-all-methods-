@@ -93,26 +93,26 @@
 
 // question 1:(Easy level problems)
 
-// function reverseString(str) {
+function reverseString(str) {
 
-//   let reversed = ""
+  let reversed = ""
 
-//   for(let i=str.length -1; i>=0; i--){
-//     reversed += str[i]
-//   }
-//   return reversed
-// }
+  for(let i=str.length -1; i>=0; i--){
+    reversed += str[i]
+  }
+  return reversed
+}
 
-// console.log(reverseString("Hello World")) // dlroW olleH
+console.log(reverseString("Hello World")) // dlroW olleH
 
 
 
 // build in method
 
-// function reverseString(str) {
-//   return str.split("").reverse().join("")
-// }
-// console.log(reverseString("Hello World")) // dlroW olleH
+function reverseString(str) {
+  return str.split("").reverse().join("")
+}
+console.log(reverseString("Hello World")) // dlroW olleH
 
 
 
@@ -120,34 +120,34 @@
 
 // question 2 check string it palindrome or not
 
-// function palindrome(str){
-//   let res=""
-//   for(let i=str.length-1; i>=0; i--){
-//     res += str[i]
-//   }
-//     if(str===res){
-//       console.log("It's palindrome")
-//     }
-//     else{
-//       console.log('Not Palindrome')
-//     }
-// }
-// palindrome('mark')
+function palindrome(str){
+  let res=""
+  for(let i=str.length-1; i>=0; i--){
+    res += str[i]
+  }
+    if(str===res){
+      console.log("It's palindrome")
+    }
+    else{
+      console.log('Not Palindrome')
+    }
+}
+palindrome('mark')
 
 
 // inbuid methods
 
-// function palindrome(str) {
-//   let result= str.split("").reverse().join("")
+function palindrome(str) {
+  let result= str.split("").reverse().join("")
 
-//   if(result===str){
-//     console.log('palindrome')
-//   }
-//   else{
-//     console.log('not palindrome')
-//   }
-// }
-// palindrome('level')
+  if(result===str){
+    console.log('palindrome')
+  }
+  else{
+    console.log('not palindrome')
+  }
+}
+palindrome('level')
 
 
 // captlize the first letter in string
